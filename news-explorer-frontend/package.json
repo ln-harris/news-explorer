@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --open",
     "build": "vite build",
+    "postbuild": "mkdir -p dist/saved-news && cp dist/index.html dist/saved-news/index.html",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",

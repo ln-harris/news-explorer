@@ -58,7 +58,7 @@ To try the demo, click **Sign in** and enter:
 
 You can also try the sign-up form using **Elise** as the username and the credentials above. Signing up displays a success message; you can then sign in to explore the demo.
 
-Authentication is simulated; no real account is created. The demo signs you in as **Elise**. Saved articles and login state reset when the page is refreshed.
+Authentication is simulated; no real account is created. The demo signs you in as **Demo User**. Your login and saved articles survive refreshes in the same tab. Signing out or closing the tab clears them.
 
 Please use demo credentials rather than personal passwords.
 
@@ -90,7 +90,6 @@ Please use demo credentials rather than personal passwords.
 
 - Connect the application to a backend authentication system
 - Store users and saved articles in a database
-- Preserve the user’s session after refreshing the browser
 
 ## Project Pitch Video
 
