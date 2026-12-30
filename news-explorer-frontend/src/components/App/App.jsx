@@ -16,7 +16,7 @@ function App() {
 
   function handleLogin() {
     setIsLoggedIn(true);
-    setCurrentUser({ name: "Elise" });
+    setCurrentUser({ name: "Demo User" });
   }
 
   function handleLogout() {
